@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.netlify/
+.DS_Store
+Thumbs.db
+/pattern-practice-github-upload.zip
+
+# Supabase local state
+supabase/.temp/
+supabase/.branches/
+
+# Keys and logs
+*.pem
+*.key
+*.log

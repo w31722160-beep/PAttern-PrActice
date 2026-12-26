@@ -1,0 +1,2 @@
+[functions.daily-challenge]
+verify_jwt = false
